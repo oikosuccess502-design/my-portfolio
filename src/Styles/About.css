@@ -1,0 +1,16 @@
+.about {
+  background-color: #FFFFFF;
+}
+
+.about_content {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+}
+
+.about_content p {
+  color: #555D58;
+  font-size: 17px;
+  line-height: 1.9;
+  margin-top: 20px;
+}

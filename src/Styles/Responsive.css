@@ -1,0 +1,91 @@
+@media screen and (max-width: 768px) {
+  section {
+    padding: 60px 5%;
+  }
+
+  .navbar {
+    padding: 18px 5%;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .navbar_links {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .home {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .home_content {
+    width: 100%;
+  }
+
+  .home_content h1 {
+    font-size: 35px;
+  }
+
+  .home_buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .home_image {
+    width: 100%;
+  }
+
+  .home_image img {
+    width: 250px;
+    height: 280px;
+  }
+
+  .skills_container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .education_container {
+    grid-template-columns: 1fr;
+  }
+
+  .projects_container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  .navbar_links {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .navbar_links a {
+    font-size: 13px;
+  }
+
+  .home_content h1 {
+    font-size: 29px;
+  }
+
+  .skills_container {
+    grid-template-columns: 1fr;
+  }
+
+  .project_buttons {
+    flex-wrap: wrap;
+  }
+
+  .contact_container {
+    padding: 20px;
+  }
+
+  .footer_links {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}

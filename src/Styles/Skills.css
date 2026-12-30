@@ -1,0 +1,28 @@
+.skills {
+  background-color: #F7F5EF;
+}
+
+.skills_container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.skill_card {
+  background-color: #FFFFFF;
+  padding: 25px;
+  text-align: center;
+  border: 1px solid #E5E0D5;
+  border-bottom: 4px solid #C7A45B;
+  border-radius: 8px;
+  color: #123C35;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.skill_card:hover {
+  background-color: #123C35;
+  color: #FFFFFF;
+  transform: translateY(-5px);
+}

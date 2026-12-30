@@ -1,0 +1,28 @@
+.education {
+  background-color: #FFFFFF;
+}
+
+.education_container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.education_card {
+  background-color: #F7F5EF;
+  padding: 30px;
+  border-left: 5px solid #C7A45B;
+  border-radius: 8px;
+}
+
+.education_card h3 {
+  color: #123C35;
+  margin-bottom: 12px;
+}
+
+.education_card p {
+  color: #555D58;
+  line-height: 1.7;
+  margin-top: 8px;
+}
